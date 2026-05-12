@@ -1,0 +1,39 @@
+# ATIVIDADE-07
+# QUESTÃO 01
+ Variável X Constante
+Variável: Altera durante o processo (ex: temperatura medida agora).
+Constante: Permanece fixa (ex: limite máximo de 100°C).
+# QUESTÃO 02
+Comando leia() e Tipos de Dados
+Função: Capturar dados externos (sensores ou teclado).
+Crucial: O tipo define a precisão (ex: usar Real para 37.5°C garante que o sistema não ignore os decimais e cause falhas).
+# QUESTÃO 03
+Operadores Lógicos na Segurança
+E (AND): Exige todas as condições (Botão ON E Porta fechada).
+OU (OR): Basta uma condição (Fumaça OU Calor ativa o alarme).
+NÃO (NOT): Inverte o estado (Sinal de "NÃO erro" permite operar).
+# QUESTÃO 04
+Estrutura de Repetição na Produção
+O que é: Bloco de código que se repete automaticamente.
+Uso: Tarefas cíclicas, como processar cada uma das 500 peças de um lote na esteira.
+# QUESTÃO 05
+enquanto X para
+Enquanto (while): Repete até uma condição mudar (ex: até o tanque encher).
+Para (for): Repete um número fixo de vezes (ex: 10 vezes seguidas).
+# QUESTÃO 06
+Loop Infinito e Riscos
+O que é: Um laço que nunca para de rodar.
+Risco: Trava o sistema industrial, podendo impedir o desligamento de emergência de uma máquina ou causar superaquecimento.
+# QUESTÃO 07
+Módulo (%) e Divisão Inteira (/)
+Divisão (/): Indica quantos lotes completos foram formados.
+Módulo (%): Indica quantas peças sobraram fora dos lotes (o resto).
+# QUESTÃO 08
+Identação do Código
+Essencial: Organiza visualmente a hierarquia da lógica. Em equipes, evita que um colega interprete errado o fluxo do programa e cause bugs.
+# QUESTÃO 09 
+Condicional Composta (se / senao)
+Uso: Define dois caminhos claros. Se o sensor detectar "Alta Pressão", abre a válvula; senão, mantém a operação normal.
+# QUESTÃO 10
+Documentação e Comentários
+Importância: Explica a intenção por trás do código. Economiza tempo e dinheiro em manutenções futuras, permitindo que outros entendam a lógica rapidamente.
